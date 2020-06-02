@@ -8,6 +8,6 @@ so we need to convert it to pkcs8 unencrypted.
 
 `openssl pkcs8 -topk8 -nocrypt -in clientKeyEncrypted.pem -out clientKey.pem `
 
-#delete clientKeyEncrypted.pem 
+Delete clientKeyEncrypted.pem 
 `rm clientKeyEncrypted.pem `
 
